@@ -1,0 +1,8 @@
+# Lazy.nvim lock file (можно коммитить для воспроизводимости, или игнорировать)
+# nvim/lazy-lock.json
+
+# Скомпилированные файлы gruvbox-material
+nvim/plugin/
+
+# Lua bytecode cache (генерируется автоматически)
+nvim/lua/.luac/
